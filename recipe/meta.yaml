@@ -1,6 +1,6 @@
 {% set name = "pgcli" %}
-{% set version = "4.7.1" %}
-{% set sha256 = "195d00ae994c89d43ed8e570ddfa0a9fb6105e6b783dfc1eb6cea9b326dc3346" %}
+{% set version = "4.8.0" %}
+{% set sha256 = "11e6eceb54098d70c00bfc6d3cfe7ee47f58cbccd65ceb4640e97d7ce5111fe6" %}
 
 package:
   name: {{ name|lower }}
